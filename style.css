@@ -464,6 +464,66 @@ a {
   padding: 20px 0 0;
 }
 
+/* One-page additions */
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 28px;
+  max-width: 560px;
+}
+
+.about-text {
+  max-width: 720px;
+  color: #cbd5e1;
+  font-size: 1.05rem;
+}
+
+.toggle-detail {
+  border: none;
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+.project-detail {
+  display: none;
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(148, 163, 184, 0.16);
+  color: #cbd5e1;
+  font-size: 0.95rem;
+}
+
+.project-detail.open {
+  display: block;
+}
+
+.project-detail p {
+  margin: 0 0 12px;
+}
+
+.project-detail p:last-child {
+  margin-bottom: 0;
+}
+
+.contact-grid-simple {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.contact-grid-simple .contact-card {
+  text-decoration: none;
+  display: block;
+}
+
+@media (max-width: 720px) {
+  .stats-row,
+  .contact-grid-simple {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (max-width: 960px) {
   .hero {
     grid-template-columns: 1fr;

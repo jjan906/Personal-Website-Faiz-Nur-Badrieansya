@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Home | Faiz Nur Badrieansya</title>
+  <title>Faiz Nur Badrieansya — Portofolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -11,33 +11,32 @@
 </head>
 <body>
   <div class="page-container">
+
     <header class="topbar">
-      <a href="index.html" class="brand">Faiz<span>Nur</span></a>
+      <a href="#home" class="brand">Faiz<span>Nur</span></a>
       <button class="menu-toggle" aria-label="Toggle navigation">
-        <span></span>
-        <span></span>
-        <span></span>
+        <span></span><span></span><span></span>
       </button>
       <nav class="nav-links">
-        <a href="index.html">Home</a>
-        <a href="about.html">About Us</a>
-        <a href="news.html">News</a>
-        <a href="contact.html">Contact Us</a>
+        <a href="#about">Tentang</a>
+        <a href="#proyek">Proyek</a>
+        <a href="#sertifikat">Sertifikat</a>
+        <a href="#kontak">Kontak</a>
       </nav>
     </header>
 
     <main>
-      <section class="hero section">
+      <!-- HERO -->
+      <section id="home" class="hero section visible">
         <div class="hero-content">
-          <p class="eyebrow">Mahasiswa Sistem Informasi • IT PLN 2024</p>
+          <p class="eyebrow">Mahasiswa Sistem Informasi • IT PLN</p>
           <h1>Halo, saya <span>Faiz Nur Badrieansya</span></h1>
-          <p>Saya membangun solusi digital dengan Laravel, PHP, Go, Python, dan C++. Di website ini, Anda dapat melihat karya saya, membaca berita kegiatan, dan langsung terhubung untuk kolaborasi.</p>
+          <p>Mahasiswa Sistem Informasi semester 5 dengan IPK 3.85. Membangun aplikasi web dengan Laravel &amp; PHP, backend dengan Go, serta pemrograman Python dan C++.</p>
           <div class="hero-actions">
-            <a href="about.html" class="button primary">Tentang Saya</a>
-            <a href="contact.html" class="button secondary">Contact Us</a>
+            <a href="#proyek" class="button primary">Lihat Proyek</a>
+            <a href="#kontak" class="button secondary">Hubungi Saya</a>
           </div>
           <div class="contact-social">
-            <p>Ikuti saya:</p>
             <div class="social-links">
               <a href="https://www.instagram.com/faiznurbadrieansya" target="_blank" rel="noreferrer" aria-label="Instagram">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5A4.25 4.25 0 0 0 20.5 16.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5Zm8.88 2.22a.88.88 0 1 1 0 1.76.88.88 0 0 1 0-1.76ZM12 7.25a4.75 4.75 0 1 1 0 9.5 4.75 4.75 0 0 1 0-9.5Zm0 1.5a3.25 3.25 0 1 0 0 6.5 3.25 3.25 0 0 0 0-6.5Z"/></svg>
@@ -53,56 +52,110 @@
         </div>
         <div class="hero-image">
           <img src="profile.png" alt="Foto profil Faiz Nur Badrieansya">
-          <div class="hero-badge">SISTEM INFORMASI 24</div>
+          <div class="hero-badge">SISTEM INFORMASI</div>
         </div>
       </section>
 
-      <section class="section about-preview">
+      <!-- ABOUT -->
+      <section id="about" class="section">
         <div class="section-header">
-          <span>About Me</span>
+          <span>Tentang</span>
           <h2>Mahasiswa IT PLN yang belajar pengembangan web, sistem informasi, dan IoT.</h2>
         </div>
-        <div class="cards-grid">
-          <article class="project-card">
-            <h3>Web Development</h3>
-            <p>Membangun aplikasi web modern dan responsif menggunakan Laravel, PHP, dan JavaScript.</p>
-          </article>
-          <article class="project-card">
-            <h3>IoT & Backend</h3>
-            <p>Mengembangkan sistem smart door dengan backend berbahasa Go untuk mata kuliah Pemrograman IoT.</p>
-          </article>
-          <article class="project-card">
-            <h3>Data & Sistem</h3>
-            <p>Memahami struktur data, basis data, kecerdasan buatan, dan cara merancang sistem informasi yang dapat digunakan.</p>
-          </article>
+        <div class="stats-row">
+          <div class="stat-item"><strong>3.85</strong><span>IPK</span></div>
+          <div class="stat-item"><strong>6+</strong><span>Proyek</span></div>
+          <div class="stat-item"><strong>3</strong><span>Sertifikat</span></div>
         </div>
+        <p class="about-text">Saya memilih Sistem Informasi karena menggabungkan logika pemrograman dengan manajemen data. Kemampuan saya mencakup pengembangan web dengan Laravel &amp; PHP, backend dengan Go, serta pemrograman Python dan C++. Saya juga aktif di organisasi kampus sebagai Staff Biro Inventaris dan Aset HIMASI.</p>
       </section>
 
-      <section class="section news-preview">
+      <!-- PROYEK -->
+      <section id="proyek" class="section">
         <div class="section-header">
-          <span>News</span>
-          <h2>Berita terbaru dari proyek dan aktivitas kampus.</h2>
+          <span>Proyek</span>
+          <h2>Karya dan tugas kuliah yang pernah saya kerjakan.</h2>
         </div>
         <div class="projects-grid">
           <article class="project-card">
-            <h3>SI-MOM — Sistem Informasi Manajemen Organisasi</h3>
-            <p>Tugas akhir kelompok mata kuliah Pemrograman Web; sistem manajemen organisasi berbasis Laravel.</p>
-            <a href="news-detail.html" class="button secondary">Baca Detail</a>
+            <h3>SI-MOM</h3>
+            <p>Tugas akhir kelompok Pemrograman Web — sistem informasi manajemen organisasi berbasis Laravel.</p>
+            <a href="https://github.com/jjan906/SI-MOM" target="_blank" rel="noreferrer" class="button secondary">GitHub →</a>
           </article>
           <article class="project-card">
-            <h3>Personal Portfolio Website</h3>
-            <p>Website personal untuk menampilkan proyek, pengalaman, dan pengembangan sistem berbasis teknologi.</p>
-            <a href="news.html" class="button secondary">Lihat Berita</a>
+            <h3>Smart Door</h3>
+            <p>Tugas Pemrograman IoT — sistem smart door dengan backend Go dan frontend terpisah.</p>
+            <a href="https://github.com/jjan906/smart-door-backend" target="_blank" rel="noreferrer" class="button secondary">GitHub →</a>
+          </article>
+          <article class="project-card">
+            <h3>Klinik App</h3>
+            <p>Sistem manajemen klinik berbasis web menggunakan Laravel, PHP, dan Blade.</p>
+            <a href="https://github.com/jjan906/klinik-app" target="_blank" rel="noreferrer" class="button secondary">GitHub →</a>
+          </article>
+          <article class="project-card">
+            <h3>Web Kani Kopi</h3>
+            <p>Proyek mandiri — website berbasis PHP untuk usaha kopi.</p>
+            <a href="https://github.com/jjan906/Web-kani-kopi" target="_blank" rel="noreferrer" class="button secondary">GitHub →</a>
+          </article>
+          <article class="project-card">
+            <h3>Smart Home Arduino</h3>
+            <p>Simulasi rumah pintar di Tinkercad: sensor PIR, relay, servo, LED, keypad, dan LCD I2C.</p>
+            <button type="button" class="button secondary toggle-detail" data-target="detail-smarthome">Baca Detail</button>
+            <div id="detail-smarthome" class="project-detail">
+              <p>Sistem dirancang untuk mengintegrasikan berbagai komponen input dan output dalam satu rangkaian embedded system. Sensor PIR mendeteksi gerakan yang mengaktifkan relay, servo, dan LED secara otomatis. Keypad 4x4 digunakan untuk masuk ke mode konfigurasi, dan LCD 16x2 (I2C) menampilkan status sistem secara real-time.</p>
+              <p>Tingkat kecerahan LED diatur dengan potensiometer, dan nilai konfigurasi disimpan di EEPROM agar tetap tersimpan meski sistem dimatikan. Seluruh sistem diuji melalui simulasi Tinkercad tanpa perangkat keras fisik.</p>
+            </div>
+          </article>
+          <article class="project-card">
+            <h3>UTS Deep Learning</h3>
+            <p>Tugas UTS Deep Learning menggunakan Python dan Jupyter Notebook.</p>
+            <a href="https://github.com/jjan906/UTS_DEEPL_KELAS-C_202432093_Faiz-Nur-Badrieansya" target="_blank" rel="noreferrer" class="button secondary">GitHub →</a>
           </article>
         </div>
       </section>
 
-      <section class="section contact-preview">
+      <!-- SERTIFIKAT -->
+      <section id="sertifikat" class="section">
+        <div class="section-header">
+          <span>Sertifikat</span>
+          <h2>Pencapaian dan sertifikasi yang telah diperoleh.</h2>
+        </div>
+        <div class="cards-grid">
+          <article class="project-card">
+            <h3>MOS Excel 2019</h3>
+            <p>Microsoft Office Specialist — Excel 2019 Associate. Februari 2025.</p>
+          </article>
+          <article class="project-card">
+            <h3>BEES — Basic English</h3>
+            <p>Basic English Education Standardization, skor 78 (B1). Februari 2025.</p>
+          </article>
+          <article class="project-card">
+            <h3>FreeClass DQLab</h3>
+            <p>Partisipasi kelas Data Science oleh DQLab x ITPLN. Oktober 2024.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- KONTAK -->
+      <section id="kontak" class="section">
         <div class="section-header">
           <span>Kontak</span>
-          <h2>Siap bekerja sama? Kunjungi halaman Contact Us untuk terhubung langsung.</h2>
+          <h2>Siap bekerja sama? Hubungi saya langsung.</h2>
         </div>
-        <a href="contact.html" class="button primary">Contact Us</a>
+        <div class="contact-grid-simple">
+          <a href="mailto:faiznurbadrieansya@gmail.com" class="contact-card">
+            <h3>Email</h3>
+            <p>faiznurbadrieansya@gmail.com</p>
+          </a>
+          <a href="tel:+6282183526908" class="contact-card">
+            <h3>Telepon</h3>
+            <p>+62 821-8352-6908</p>
+          </a>
+          <a href="https://www.linkedin.com/in/faiz-nur-badrieansya-0b57263b7/" target="_blank" rel="noreferrer" class="contact-card">
+            <h3>LinkedIn</h3>
+            <p>Faiz Nur Badrieansya</p>
+          </a>
+        </div>
       </section>
     </main>
 
